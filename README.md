@@ -8,7 +8,7 @@ The University Management System is designed around a hierarchical university st
 The project follows a layered architecture to separate business logic, data access, and API concerns, making the application easier to maintain and extend.
 
 
-* Tech Stack
+\* Tech Stack
 
 - Backend
 C#
