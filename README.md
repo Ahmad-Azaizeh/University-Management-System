@@ -73,5 +73,20 @@ Handles database access, Entity Framework Core configuration, and repository imp
 Exposes RESTful endpoints and configures authentication, authorization, dependency injection, and middleware. <br>
 <br>
 <br>
+
+## Screenshots
+
+### Login
+![Login](screenshots/login-page.png)
+
+### Professors Management
+![Professors Management](screenshots/professors-management.png)
+
+### Professor Grades
+![Professor Grades](screenshots/grade-management.png)
+
+### Student Enrollments
+![Student Enrollments](screenshots/student-enrollments.webp)
+
 ## Purpose 
 This project was developed as a full-stack application to demonstrate practical skills in backend development, API design, database management, authentication, authorization, and frontend integration using the .NET and React ecosystems. <br>
