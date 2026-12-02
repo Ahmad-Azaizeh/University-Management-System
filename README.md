@@ -11,21 +11,21 @@ The project follows a layered architecture to separate business logic, data acce
 ## Tech Stack 
 
 ### Backend
-C# <br>
-ASP.NET Core Web API (.NET 10) <br>
-Entity Framework Core <br>
-SQL Server <br>
-JWT Authentication <br>
-Role-Based Authorization <br>
-Generic Repository Pattern <br>
-Clean Architecture <br>
+- C# <br>
+- ASP.NET Core Web API (.NET 10) <br>
+- Entity Framework Core <br>
+- SQL Server <br>
+- JWT Authentication <br>
+- Role-Based Authorization <br>
+- Generic Repository Pattern <br>
+- Clean Architecture <br>
 
 ### Frontend 
-React 19 <br>
-React Router <br>
-Vite <br>
-JavaScript <br>
-CSS <br>
+- React 19 <br>
+- React Router <br>
+- Vite <br>
+- JavaScript <br>
+- CSS <br>
 <br>
 <br>
 
@@ -46,15 +46,15 @@ Views personal academic information, courses, and grades. <br>
 <br>
 
 ### Key Features 
-\-  JWT-based authentication and authorization. <br>
-\-  Role-based access control. <br>
-\-  Separate dashboards for different user roles. <br>
-\-  Management of schools, users, professors, students, courses, and enrollments. <br>
-\-  Search, filtering, and pagination for data management. <br>
-\-  Academic grade management. <br>
-\-  Dashboard statistics. <br>
-\-  Entity Framework Core database migrations. <br>
-\-  Swagger API documentation. <br>
+-  JWT-based authentication and authorization. <br>
+-  Role-based access control. <br>
+-  Separate dashboards for different user roles. <br>
+-  Management of schools, users, professors, students, courses, and enrollments. <br>
+-  Search, filtering, and pagination for data management. <br>
+-  Academic grade management. <br>
+-  Dashboard statistics. <br>
+-  Entity Framework Core database migrations. <br>
+-  Swagger API documentation. <br>
 <br>
 <br>
 
